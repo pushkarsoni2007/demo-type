@@ -1,2 +1,3 @@
 # demo-type
-This was my first repository
+This is my first repository
+pushkar soni
